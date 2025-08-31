@@ -1,0 +1,54 @@
+{
+  "timestamp": "20250802_100505",
+  "experiment_config": {
+    "sample_size": 150000,
+    "experiments": [
+      "基準組\n(對比學習+多層分群)",
+      "對照組A\n(無對比學習+多層分群)",
+      "對照組B\n(對比學習+無多層分群)",
+      "對照組C\n(無對比學習+無多層分群)"
+    ]
+  },
+  "results": {
+    "baseline": {
+      "experiment": "對比學習+多層分群（基準）",
+      "n_clusters": 154,
+      "noise_ratio": 0.0,
+      "silhouette_score": 0.0873393788933754,
+      "davies_bouldin_score": 2.082300169815907,
+      "calinski_harabasz_score": 230.77709644120338,
+      "error": null,
+      "time_cost": 820.7610046863556
+    },
+    "group_a": {
+      "experiment": "無對比學習+多層分群",
+      "n_clusters": 154,
+      "noise_ratio": 0.0,
+      "silhouette_score": 0.056123748421669006,
+      "davies_bouldin_score": 2.941845156908765,
+      "calinski_harabasz_score": 19.568681484684717,
+      "error": null,
+      "time_cost": 818.8630850315094
+    },
+    "group_b": {
+      "experiment": "對比學習+無多層分群",
+      "n_clusters": 232,
+      "noise_ratio": 0.0,
+      "silhouette_score": 0.05280415713787079,
+      "davies_bouldin_score": 2.0280854254267426,
+      "calinski_harabasz_score": 170.61841063978824,
+      "error": null,
+      "time_cost": 1003.061341047287
+    },
+    "group_c": {
+      "experiment": "無對比學習+無多層分群",
+      "n_clusters": 232,
+      "noise_ratio": 0.0,
+      "silhouette_score": 0.049628764390945435,
+      "davies_bouldin_score": 2.7530363325330143,
+      "calinski_harabasz_score": 14.630804379336787,
+      "error": null,
+      "time_cost": 980.2615239620209
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "n_clusters": 6,
+  "n_noise": 0,
+  "n_samples_eval": 50000,
+  "silhouette": 0.2798404097557068,
+  "calinski_harabasz": 4892.028328726844,
+  "davies_bouldin": 2.109997405804244
+}
